@@ -1,0 +1,12 @@
+# requirements.txt for AI Voice Agent
+# This file lists the core Python dependencies for speech-to-text (STT),
+#
+# Core ML/AI Libraries
+torchaudio      # Audio utilities for PyTorch
+# pyannote.audio for advanced audio processing (e.g., speaker diarization)
+pyannote.audio @ git+https://github.com/pyannote/pyannote-audio
+# OpenAI Python library for API calls to language models
+openai==1.10.0
+# Pydub for simple audio file manipulation and format conversion
+pydub
+soundfile

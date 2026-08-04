@@ -1,0 +1,13 @@
+# Updated requirements for AI Voice Agent
+# Using pyttsx3 for TTS (offline, open source) and whisper.cpp for STT
+# Using OpenRouter API for LLM (with Gemma model)
+
+# Core dependencies
+openai==1.10.0
+pydub
+soundfile
+pyttsx3
+python-dotenv
+
+# Note: We are using whisper.cpp as a subprocess, so no Python package needed for STT
+# We are not using pyannote.audio for diarization in this simplified version

@@ -1,0 +1,1 @@
+In this project, you will help me create an AI voice agent that answers calls and makes agentic decisions, like handing it off to a human or scheduling appointments for the customer. It must soud human, and the goal is to create one that's production ready so I can have local businesses pay a monthly subscription fee for it.
