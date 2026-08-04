@@ -41,6 +41,10 @@ Each folder contains a project with a brief description of what it does.
   Completes agentic work and responds instantly as a voice assistant on desktop.  
   [Learn more](ca://s?q=Explain_Voice_Agent)
 
+- **AI Voice Agent**  
+  Production-ready voice AI for businesses to never miss calls — STT (Whisper), LLM (OpenRouter), TTS (Piper), telephony (Asterisk/Kamailio). Built to increase revenue by capturing every lead 24/7.  
+  [Learn more](ca://s?q=Explain_AI_Voice_Agent)
+
 - **Gmail Summarizer**  
   Summarizes and organizes school emails autonomously using AI for school students using ActivePieces.  
   [Learn more](ca://s?q=Explain_Gmail_Summarizer)
